@@ -94,11 +94,24 @@ public class Game {
                 }
                 String[] parts = command.split(" ");
 
-                if (parts.length == 3 &&
-                        parts[0].equalsIgnoreCase("move")) {
+                if (!(parts.length == 3 &&
+                        parts[0].equalsIgnoreCase("move"))) {
 
-                    String vehicleId = parts[1];
-                    int distance = Integer.parseInt(parts[2]);
+                    System.out.println(
+                            "Ervenytelen parancs! Hasznalhato parancsok:"
+                    );
+
+                    System.out.println("move A 1");
+                    System.out.println("save");
+                    System.out.println("load");
+                    System.out.println("score");
+                    System.out.println("exit");
+
+                    continue;
+                }
+
+                String vehicleId = parts[1];
+                int distance = Integer.parseInt(parts[2]);
 
                     for (Vehicle vehicle : gameState.getVehicles()) {
 
@@ -194,7 +207,7 @@ public class Game {
                             }
                         }
                     }
-                }
+
             }
 
         } catch (Exception e) {
