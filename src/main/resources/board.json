@@ -1,20 +1,18 @@
 {
   "rows": 6,
   "cols": 12,
+  "exits": {
+    "A": { "row": 2, "col": 11 },
+    "B": { "row": 3, "col": 0 }
+  },
   "vehicles": [
-    {
-      "id": "A",
-      "row": 2,
-      "col": 9,
-      "length": 2,
-      "orientation": "HORIZONTAL"
-    },
-    {
-      "id": "B",
-      "row": 2,
-      "col": 8,
-      "length": 2,
-      "orientation": "HORIZONTAL"
-    }
+    { "id": "A", "row": 2, "col": 1, "length": 2, "orientation": "HORIZONTAL" },
+    { "id": "B", "row": 3, "col": 9, "length": 2, "orientation": "HORIZONTAL" },
+    { "id": "C", "row": 1, "col": 4, "length": 3, "orientation": "VERTICAL" },
+    { "id": "D", "row": 2, "col": 7, "length": 3, "orientation": "VERTICAL" },
+    { "id": "E", "row": 0, "col": 6, "length": 2, "orientation": "HORIZONTAL" },
+    { "id": "F", "row": 4, "col": 3, "length": 3, "orientation": "HORIZONTAL" },
+    { "id": "G", "row": 0, "col": 10, "length": 3, "orientation": "VERTICAL" },
+    { "id": "H", "row": 3, "col": 2, "length": 2, "orientation": "VERTICAL" }
   ]
 }
